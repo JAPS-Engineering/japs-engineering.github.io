@@ -82,6 +82,13 @@ empresa que opera bajo legislación chilena, incluida la Ley N° 21.719 de
 protección de datos personales; en los documentos legales prevalece la
 versión en español.
 
+## Para agentes de IA
+
+- [Versión completa](https://japs.ing/llms-full.txt): servicios, industrias y casos con desafío, solución e impacto.
+- [Servidor MCP](https://japs.ing/mcp): Streamable HTTP sin autenticación. Herramientas para conocer servicios y casos, evaluar si JAPS calza con una necesidad y dejar un contacto con el consentimiento de la persona.
+- [Preguntar](https://japs.ing/ask?q=): respuesta en lenguaje natural basada solo en información publicada por JAPS.
+- [Datos estructurados](https://japs.ing/agentes/conocimiento.json): lo mismo en JSON, en español e inglés.
+
 ${section('es')}
 
 ---

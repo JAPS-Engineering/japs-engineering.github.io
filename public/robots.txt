@@ -53,3 +53,5 @@ User-agent: CCBot
 Allow: /
 
 Sitemap: https://japs.ing/sitemap-index.xml
+
+# Agentes de IA: https://japs.ing/llms.txt, https://japs.ing/llms-full.txt y el servidor MCP en https://japs.ing/mcp

@@ -16,6 +16,10 @@ function render(k: AgentKnowledge): string {
 
 ${o.legalName}, RUT ${o.taxID}. ${o.base}. ${en ? 'Contact' : 'Contacto'}: ${o.email} · ${o.telephone}.
 
+## ${en ? 'What JAPS does' : 'Qué hace JAPS'}
+
+${k.scope}
+
 ## ${en ? 'Services' : 'Servicios'}
 
 ${k.services

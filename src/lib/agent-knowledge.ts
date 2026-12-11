@@ -95,6 +95,9 @@ export function agentKnowledge(lang: Lang) {
       bio: oneLine(p.bio),
       url: abs(profilePath(p.slug, lang)),
     })),
+    scope: en
+      ? 'JAPS builds any technology solution for companies and institutions: custom software, web and mobile platforms, systems, ERP and API integration, data and dashboards, process automation and artificial intelligence. Its focus is mining, manufacturing, retail and education. The case studies are a few examples, not the limit of what JAPS does: if a need or an industry is not listed, write to JAPS to evaluate it.'
+      : 'JAPS desarrolla cualquier solución tecnológica para empresas e instituciones: software a medida, plataformas web y móviles, integración de sistemas, ERP y APIs, datos y dashboards, automatización de procesos e inteligencia artificial. Su foco está en minería, manufactura, retail y educación. Los casos de éxito son algunos ejemplos, no el límite de lo que hace JAPS: si una necesidad o una industria no aparece, escribe a JAPS para evaluarla.',
     howToEngage: en
       ? [
           'Describe the problem, the industry and the systems involved using the contact form, the request_contact MCP tool or WhatsApp.',

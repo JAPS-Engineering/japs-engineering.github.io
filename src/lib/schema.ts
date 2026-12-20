@@ -353,6 +353,8 @@ export function graph(input: {
   lang: Lang;
   /** Equipo del idioma; sus socios van en `founder` de la organización. */
   equipo?: readonly Persona[];
+  /** Último cambio real del contenido (src/lib/lastmod.ts); sin él no se declara. */
+  dateModified?: string;
 }): Node {
   const extra = input.nodes ?? [];
   const hasOwnPage = extra.some((node) => node['@type'] === 'WebPage' || node['@type'] === 'ProfilePage');
@@ -368,14 +370,25 @@ export function graph(input: {
         inLanguage: langTag[input.lang],
         isPartOf: ref(ID.website),
         about: ref(ID.organization),
+        dateModified: input.dateModified,
       });
+
+  /* Las páginas que traen su propio WebPage o ProfilePage reciben la fecha
+     ahí, salvo que ya declaren una (las legales usan la de su frontmatter). */
+  const extraWithDate = input.dateModified
+    ? extra.map((node) =>
+        (node['@type'] === 'WebPage' || node['@type'] === 'ProfilePage') && node.dateModified === undefined
+          ? { ...node, dateModified: input.dateModified }
+          : node,
+      )
+    : extra;
 
   const nodes = [
     organizationNode(input.lang, { founder: founderRefs(input.equipo ?? [], input.lang) }),
     websiteNode(input.lang),
     page,
     breadcrumbNode(input.crumbs),
-    ...extra,
+    ...extraWithDate,
   ].filter((node): node is Node => node !== undefined);
 
   return { '@context': 'https://schema.org', '@graph': nodes };

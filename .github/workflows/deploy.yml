@@ -49,6 +49,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Historial completo: src/lib/lastmod.ts saca de git la fecha real de
+          # cada página para el sitemap y el JSON-LD. Con un clon superficial
+          # esas fechas simplemente no se emiten.
+          fetch-depth: 0
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:

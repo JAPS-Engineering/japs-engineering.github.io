@@ -22,6 +22,7 @@ import {
   type Crumb,
   type Node,
 } from '../../lib/schema';
+import { lastModified } from '../../lib/lastmod';
 
 interface Props {
   /** Sin sufijo de marca — se añade aquí. */
@@ -99,6 +100,7 @@ const jsonLd = graph({
   nodes: schema,
   lang,
   equipo,
+  dateModified: lastModified(Astro.url.pathname),
 });
 ---
 

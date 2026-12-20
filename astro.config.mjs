@@ -2,6 +2,7 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { alternatePath, langTag, langs } from './src/i18n/routes.ts';
+import { lastModified } from './src/lib/lastmod.ts';
 
 /**
  * `site` es la única fuente del origen canónico para Astro. Debe coincidir
@@ -52,6 +53,11 @@ export default defineConfig({
         else if (/^\/(nosotros|about|profile|team)/.test(bare)) item.priority = 0.7;
         else if (/^\/(terminos|terms|privacidad|privacy)\/?$/.test(bare)) item.priority = 0.3;
         else item.priority = 0.5;
+
+        /** Fecha del último commit que tocó el contenido de la página (ver
+         *  src/lib/lastmod.ts). Sin historial de git no se emite. */
+        const lastmod = lastModified(path);
+        if (lastmod) item.lastmod = lastmod;
 
         /** @param {string} p */
         const slash = (p) => (p.endsWith('/') ? p : `${p}/`);

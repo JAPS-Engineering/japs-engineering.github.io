@@ -17,7 +17,7 @@ Contact channel for data protection matters: [contacto@japs.ing](mailto:contacto
 
 ## 2. Legal framework
 
-Processing is currently governed by **Law No. 19,628 on the Protection of Private Life**, to the extent applicable. The reform introduced by **Law No. 21,719 (Chile's new Personal Data Protection Law)** generally enters into force on **1 December 2026**, according to its [official publication in the Library of the National Congress](https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1209272).
+Processing is currently governed by **Law No. 19,628 on the Protection of Private Life**, to the extent applicable. The reform introduced by **Law No. 21,719 (Chile's new Personal Data Protection Law)** generally enters into force on **15 October 2027**, the date set by [Law No. 21,855](https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1230520), according to its [official publication in the Library of the National Congress](https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1209272).
 
 We will update this policy and our procedures in line with the applicable regulations. Where we process data of individuals located in other jurisdictions, we will additionally take into account the regulations that apply there.
 

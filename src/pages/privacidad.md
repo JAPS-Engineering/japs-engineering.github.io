@@ -4,7 +4,7 @@ title: Política de privacidad y manejo de datos — JAPS Engineering
 description: Cómo JAPS Engineering trata los datos de contacto, las cuentas y los comprobantes de privacidad, y cómo ejercer tus derechos.
 eyebrow: Legal
 heading: Política de privacidad y manejo de datos.
-updated: 2026-11-26
+updated: 2026-12-24
 effective: 2026-11-26
 version: "1.2.4"
 ---
@@ -17,7 +17,7 @@ Canal de contacto para materias de protección de datos: [contacto@japs.ing](mai
 
 ## 2. Marco legal
 
-Actualmente el tratamiento se rige por la **Ley N° 19.628 sobre protección de la vida privada**, en lo que resulte aplicable. La reforma de la **Ley N° 21.719** tiene su entrada en vigencia general el **1 de diciembre de 2026**, según su [publicación oficial en la Biblioteca del Congreso Nacional](https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1209272).
+Actualmente el tratamiento se rige por la **Ley N° 19.628 sobre protección de la vida privada**, en lo que resulte aplicable. La reforma de la **Ley N° 21.719** tiene su entrada en vigencia general el **15 de octubre de 2027**, fecha fijada por la [Ley N° 21.855](https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1230520), según su [publicación oficial en la Biblioteca del Congreso Nacional](https://www.bcn.cl/leychile/Navegar/imprimir?idNorma=1209272).
 
 Actualizaremos esta política y nuestros procedimientos conforme a la normativa aplicable. Cuando tratemos datos de personas ubicadas en otras jurisdicciones, consideraremos adicionalmente la normativa que corresponda.
 

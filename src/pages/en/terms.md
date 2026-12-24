@@ -4,7 +4,7 @@ title: Terms of service — JAPS Engineering
 description: The conditions under which JAPS Engineering operates this website, provides its engineering services and delivers its digital products.
 eyebrow: Legal
 heading: Terms of service.
-updated: 2026-09-01
+updated: 2026-12-24
 effective: 2026-09-01
 version: "1.0"
 ---
@@ -122,7 +122,7 @@ The website may contain links to third-party websites and platforms, including t
 
 ## 14. Personal data protection
 
-The processing of personal data carried out by the Company is governed by the [Privacy and data policy](/en/privacy), which forms an integral part of these terms, and by Law No. 21,719 on the protection and processing of personal data (Chile's new Personal Data Protection Law).
+The processing of personal data carried out by the Company is governed by the [Privacy and data policy](/en/privacy), which forms an integral part of these terms, and by Law No. 19,628 on the Protection of Private Life, as amended by Law No. 21,719 on the protection and processing of personal data (Chile's new Personal Data Protection Law) once it enters into force on 15 October 2027.
 
 ## 15. Term and amendments
 

@@ -4,7 +4,7 @@ title: Privacy and data policy — JAPS Engineering
 description: How JAPS Engineering processes contact data, accounts and privacy consent records, and how to exercise your rights.
 eyebrow: Legal
 heading: Privacy and data policy.
-updated: 2026-11-26
+updated: 2026-12-24
 effective: 2026-11-26
 version: "1.2.4"
 ---

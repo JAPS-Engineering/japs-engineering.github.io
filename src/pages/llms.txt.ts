@@ -64,7 +64,7 @@ ${link(t('route.links'), p('links'), en ? 'Short index of every JAPS Engineering
 ## Legal
 
 ${link(t('route.terms'), p('terms'), en ? 'Terms of use of the site and of service delivery, under Chilean law. English translation; the Spanish version prevails.' : 'Condiciones de uso del sitio y de prestación de servicios, bajo ley chilena.')}
-${link(t('crumb.privacy'), p('privacy'), en ? 'Processing of personal data under Chilean Law No. 21,719. English translation; the Spanish version prevails.' : 'Tratamiento de datos personales conforme a la Ley N° 21.719 de Chile.')}`;
+${link(t('crumb.privacy'), p('privacy'), en ? 'Processing of personal data under Chilean Law No. 19,628, and under Law No. 21,719 from 15 October 2027. English translation; the Spanish version prevails.' : 'Tratamiento de datos personales conforme a la Ley N° 19.628 de Chile y, desde el 15 de octubre de 2027, a la Ley N° 21.719.')}`;
 }
 
 export const GET: APIRoute = () => {
@@ -78,9 +78,10 @@ Contacto: ${organizacion.email}${organizacion.telephone ? ` · ${organizacion.te
 ${es('site.incubator')}. Reconocimientos: ${es('site.awards')}.
 
 Este sitio está disponible en español (raíz) e inglés (/en/). Describe una
-empresa que opera bajo legislación chilena, incluida la Ley N° 21.719 de
-protección de datos personales; en los documentos legales prevalece la
-versión en español.
+empresa que opera bajo legislación chilena, incluida la Ley N° 19.628 de
+protección de datos personales y, desde el 15 de octubre de 2027, la Ley
+N° 21.719 que la modifica; en los documentos legales prevalece la versión
+en español.
 
 ## Para agentes de IA
 
@@ -98,8 +99,9 @@ ${section('es')}
 > ${organizacion.descriptionEn}
 
 This site is available in Spanish (root) and English (/en/). JAPS Engineering
-operates under Chilean law, including Law No. 21,719 on personal data
-protection; for legal documents the Spanish version prevails.
+operates under Chilean law, including Law No. 19,628 on personal data
+protection and, from 15 October 2027, Law No. 21,719 which amends it; for
+legal documents the Spanish version prevails.
 
 ${section('en')}
 `;

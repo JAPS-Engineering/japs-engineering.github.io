@@ -4,7 +4,7 @@ title: Términos de servicio — JAPS Engineering
 description: Condiciones bajo las cuales JAPS Engineering opera este sitio, presta sus servicios de ingeniería y entrega sus productos digitales.
 eyebrow: Legal
 heading: Términos de servicio.
-updated: 2026-09-01
+updated: 2026-12-24
 effective: 2026-09-01
 version: "1.0"
 ---
@@ -122,7 +122,7 @@ El sitio puede contener enlaces a sitios y plataformas de terceros, incluidos lo
 
 ## 14. Protección de datos personales
 
-El tratamiento de datos personales realizado por la Empresa se rige por la [Política de privacidad y manejo de datos](/privacidad), que forma parte integrante de estos términos, y por la Ley N° 21.719 sobre protección y tratamiento de datos personales.
+El tratamiento de datos personales realizado por la Empresa se rige por la [Política de privacidad y manejo de datos](/privacidad), que forma parte integrante de estos términos, y por la Ley N° 19.628 sobre protección de la vida privada, con las modificaciones de la Ley N° 21.719 sobre protección y tratamiento de datos personales desde su entrada en vigencia, el 15 de octubre de 2027.
 
 ## 15. Vigencia y modificaciones
 

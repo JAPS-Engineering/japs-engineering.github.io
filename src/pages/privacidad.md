@@ -4,7 +4,7 @@ title: Política de privacidad y manejo de datos — JAPS Engineering
 description: Cómo JAPS Engineering trata los datos de contacto, las cuentas y los comprobantes de privacidad, y cómo ejercer tus derechos.
 eyebrow: Legal
 heading: Política de privacidad y manejo de datos.
-updated: 2026-11-26
+updated: 2026-12-24
 effective: 2026-11-26
 version: "1.2.4"
 ---
